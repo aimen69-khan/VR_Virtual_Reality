@@ -1,0 +1,292 @@
+@media (max-width: 1200px) {
+
+  .hero-section,
+  .second-part,
+  .client-review,
+  .email-section {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .second-part-text {
+    position: static;
+    margin-top: 40px;
+  }
+
+  .second-part-img {
+    margin: 0;
+    justify-content: center;
+  }
+
+  .email-text {
+    margin: 50px;
+    text-align: center;
+  }
+
+  .email-image img {
+    width: 500px;
+  }
+
+  .client-review {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 1025px) {
+  .grid-section-images {
+    text-align: center;
+    display: block;
+  }
+
+  .grid-section-images img {
+    width: 60%;
+    margin: auto;
+  }
+}
+
+@media (max-width: 850px) {
+
+  .nav-div {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero-section {
+    flex-direction: column;
+    gap: 50px;
+    text-align: center;
+  }
+
+  .hero-text {
+    padding-bottom: 0;
+  }
+
+  .hero-text h1 {
+    font-size: 40px;
+  }
+
+  .second-part {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .second-part-img {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .VR-video-section {
+    margin: 40px;
+    justify-content: center;
+  }
+
+  .VR-video-section-image img {
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .grid-section-images {
+    text-align: center;
+    display: block;
+  }
+
+  .grid-section-images img {
+    width: 50%;
+    margin: auto;
+  }
+
+  .client-review {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .first-review,
+  .second-review,
+  .third-review {
+    margin-left: 0;
+    max-width: 90%;
+  }
+
+  .email-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .email-image img {
+    width: 100%;
+    max-width: 500px;
+  }
+}
+
+
+@media (max-width: 750px) {
+
+  .hero-text h1 {
+    font-size: 34px;
+  }
+
+  .hero-img {
+    padding: 40px;
+  }
+
+  .hero-img h1 {
+    font-size: 24px;
+  }
+
+  .second-part-text h1 {
+    font-size: 32px;
+  }
+
+  .heading-para h1 {
+    font-size: 28px;
+  }
+
+  .email-text h1 {
+    font-size: 30px;
+  }
+
+  .email-text input {
+    width: 80%;
+    margin: 15px 0;
+  }
+
+  .vr-about,
+  .vr-services,
+  .features-list,
+  .specs-section {
+    padding: 15px;
+  }
+}
+
+@media (max-width: 620px) {
+  .second-part-text p{
+    text-align: center;
+    margin-right: 30px;
+  }
+  .second-part-text button{
+    margin-right: 30px;
+  }
+  .second-part-text h1{
+    margin-left: 15px; 
+  }
+  .VR-video-section-image{
+    height: 50px;
+    width: 90px;
+  }
+}
+
+@media (max-width: 400px) {
+
+  .nav-div h1 {
+    font-size: 24px;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .nav-links li {
+    font-size: 14px;
+  }
+
+  .hero-text h1 {
+    font-size: 28px;
+  }
+
+  .hero-text p {
+    font-size: 14px;
+  }
+
+  .hero-img {
+    padding: 25px;
+    border-radius: 40px;
+  }
+
+  .hero-img h1 {
+    font-size: 20px;
+  }
+
+  .second-part-text h1 {
+    font-size: 26px;
+
+  }
+
+  .grid-section h1 {
+    font-size: 24px;
+    text-align: center;
+    margin-left: 0;
+  }
+
+  .VR-video-section {
+    margin: 20px;
+  }
+
+  .first-review,
+  .second-review,
+  .third-review {
+    padding: 25px;
+  }
+
+  .email-text {
+    margin: 20px;
+  }
+
+  .email-text h1 {
+    font-size: 24px;
+  }
+
+  .email-text input {
+    width: 100%;
+  }
+
+  blockquote {
+    font-size: 1rem;
+  }
+}
+
+
+/* =========================
+   200px
+========================= */
+@media (max-width: 200px) {
+
+  body {
+    font-size: 10px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .hero-text h1,
+  .hero-img h1,
+  .second-part-text h1,
+  .email-text h1 {
+    font-size: 14px;
+  }
+
+  .hero-img,
+  .first-review,
+  .second-review,
+  .third-review {
+    padding: 10px;
+  }
+
+  .email-text input,
+  .nav-btn {
+    width: 100%;
+    padding: 5px;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+}
